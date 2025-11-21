@@ -1,6 +1,6 @@
 {
   "name": "@vipinnagar8700/react-native-date-format",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A lightweight React Native utility for converting any date format into custom readable formats like DD-MM-YYYY, YY/MM/DD hh:mm:ss A (AM/PM), and more. Simple, fast, and dependency-free date formatter for mobile apps.",
   "keywords": [
     "react-native",
