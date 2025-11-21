@@ -1,0 +1,25 @@
+{
+  "name": "@vipinnagar8700/react-native-date-format",
+  "version": "1.0.3",
+  "description": "A lightweight React Native utility for converting any date format into custom readable formats like DD-MM-YYYY, YY/MM/DD hh:mm:ss A (AM/PM), and more. Simple, fast, and dependency-free date formatter for mobile apps.",
+  "keywords": [
+    "react-native",
+    "date-format",
+    "converter"
+  ],
+  "homepage": "https://github.com/vipinnagar8700/-vipinnagar-react-native-date-format#readme",
+  "bugs": {
+    "url": "https://github.com/vipinnagar8700/-vipinnagar-react-native-date-format/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vipinnagar8700/-vipinnagar-react-native-date-format.git"
+  },
+  "license": "ISC",
+  "author": "Vipin Naga",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
