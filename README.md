@@ -115,6 +115,6 @@ MIT — free to use in commercial and personal projects.
 
 If you like this package, please give it a **star** on GitHub and rate it on npm 🔥
 
-````
+ https://github.com/vipinnagar8700/-vipinnagar-react-native-date-format
 
 ---
